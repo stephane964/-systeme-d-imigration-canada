@@ -1,0 +1,348 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f4f6fb;
+  padding-bottom: 120px;
+  margin: 0;
+  padding: 0;
+  padding-top: 70px;
+}
+
+.header {
+  background: #0b3c5d;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  /* 🔽 AJOUT ICI */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.burger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 70vh;
+  background-image: url("./96bca937-bc3b-4c86-8700-ee993ff08563.jpg"); /* 🖼️ ton image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 40px;
+  color: white;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45); /* assombrit l'image */
+}
+
+
+.hero * {
+  position: relative;
+  z-index: 1;
+}
+ 
+
+.hero h1 {
+  font-size: 36px;
+  color: white;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 25px;
+  background: #e63946;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.container {
+  flex: 1;
+  max-width: 700px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.form .grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.form input {
+  padding: 12px;
+  width: 100%;
+}
+
+.footer {
+  background: #0b3c5d;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    background: #0b3c5d;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .form .grid {
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+  }
+}
+.payment-box {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-left: 5px solid #e63946;
+  border-radius: 5px;
+}
+
+.payment-box h3 {
+  margin-bottom: 10px;
+  color: #0b3c5d;
+}
+
+.payment-fee {
+  background: #0b3c5d;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 5px;
+  margin-top: 30px;
+}
+
+.payment-fee .amount {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #ffd166;
+}
+
+.whatsapp {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.whatsapp {
+  display: inline-block;
+  background: #25D366;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.whatsapp:hover {
+  background: #1ebc57;
+}
+.notice {
+  margin-top: 15px;
+  color: #555;
+  font-size: 14px;
+}
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.grid input {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.form-card {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 6px;
+}
+/* FOOTER FIXÉ EN BAS */
+.site-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  background: #0b3c5d; /* bleu pro */
+  color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  padding: 15px 10px;
+  font-size: 14px;
+}
+
+/* Liens */
+.site-footer a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Ligne des liens */
+.footer-links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Copyright */
+.footer-copy {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.header{
+    background-color: #1f4fb2;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+}
+.logo-quebec{
+    display: flex;
+    flex-direction: column;
+}
+.logo{
+    color: #fff;
+    font-size: 26px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+.ville{
+    color: #fff;
+    font-size: 13px;
+    margin-top: 2px;
+}
+.footer{
+    bottom:0 ;
+}
+
+@media (max-width: 768px) {
+  .burger {
+    display: block;
+    color: white;
+  }
+
+  .nav {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: #0b3c5d; /* couleur solide */
+    padding: 15px;
+    border-radius: 8px;
+    display: none;
+    flex-direction: column;
+   
+  }
+
+  .nav a {
+    margin: 10px 10px;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+}
+.legal {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  color: #333;
+  border-radius: 8px;
+}
+
+.legal h1 {
+  margin-bottom: 20px;
+  color: #0b3c5d;
+}
+
+.legal h2 {
+  margin-top: 25px;
+  color: #0b3c5d;
+}
+
+.site-footer {
+  background: #0b3c5d;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.site-footer a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscription – Immigration Canada</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">Immigration & Intégration</div>
+  <nav class="nav">
+    <a href="index.html">Accueil</a>
+    <a href="inscription.html">Inscription</a>
+    <a href="paiement.html">Paiement</a>
+  </nav>
+  <div class="burger" id="burger">☰</div>
+</header>
+
+<main class="container">
+
+  <!-- Formspree -->
+  <form 
+  action="https://formspree.io/f/xrbnvrpa"
+  method="POST"
+  class="form-card"
+>
+  <h2>Fiche d’inscription</h2>
+
+  <div class="grid">
+    <input type="text" name="nom" placeholder="Nom" required>
+    <input type="text" name="prenom" placeholder="Prénoms" required>
+    <input type="date" name="naissance" required>
+    <input type="text" name="profession" placeholder="Profession">
+    <input type="text" name="adresse" placeholder="Adresse">
+    <input type="text" name="pays" placeholder="Pays" required>
+    <input type="text" name="passport" placeholder="Passeport / CNI" required>
+    <input type="tel" name="telephone" placeholder="Téléphone" required>
+    <input type="email" name="email" placeholder="Email" required>
+  </div>
+
+  <p class="notice">
+    📸 La photo et les documents seront envoyés via WhatsApp après inscription.
+  </p>
+
+  <input type="hidden" name="_subject" value="Nouvelle inscription immigration Canada">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_redirect" value="paiement.html">
+
+  <button type="submit">Continuer vers le paiement →</button>
+</form>
+</main>
+
+<footer class="footer">
+  <p>Contact WhatsApp après inscription</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
